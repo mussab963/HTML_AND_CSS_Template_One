@@ -65,7 +65,7 @@ Creating small templates like this helps me improve my coding style, understand 
 
 ## 👨‍💻 Author
 
-**Mussab AlEtek**
+**Mosaab AlEtek**
 
 Front-End Developer in Progress 🚀
 
