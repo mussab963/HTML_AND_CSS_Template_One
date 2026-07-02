@@ -1,4 +1,4 @@
-# HTML AND CSS Template One
+# HTML AND CSS Project
 
 A simple responsive landing page built using HTML and CSS as part of my front-end learning journey.
 
